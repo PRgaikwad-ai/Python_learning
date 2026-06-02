@@ -1,0 +1,10 @@
+# String Slicing and Operations on String in Python day 12
+nayan="R15 is my favorite bike"
+ab=len(nayan)
+print("'R15 is my favorite bike', is a", ab, "letter string" )
+print(nayan[:], "=This string start form 0 end on 23 number character")
+print(nayan[:7], "=This string start form 0 end on 7 number character")
+print(nayan[18:], "=This string start form 18 end on 23 number character")
+print(nayan[9:19], "=This string start form 7 end on 19 number character")
+print(nayan[-10:-7], "=This string start form 14 end on 16 number character")
+
